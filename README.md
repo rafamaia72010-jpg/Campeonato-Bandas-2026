@@ -91,8 +91,7 @@ Arquivo	Dados armazenados
 `integrantes.txt`	Identificação individual, nome, idade, instrumento e identificação da banda vinculada.
 `pontuacoes.txt`	Identificação da banda, notas de musicalidade, marcha, sincronismo, apresentação visual e técnica, além da pontuação total.
 Os campos são gravados em uma linha por registro e separados por ponto e vírgula (`;`). Por isso, o sistema não permite que os campos de texto cadastrados contenham esse caractere.
-Arquivos de exemplo para a entrega: depois de executar o programa e cadastrar dados fictícios para demonstração, mantenha os três arquivos `.txt` gerados na pasta do projeto e envie-os ao repositório, conforme a orientação da Sprint 3. Não inclua dados pessoais reais sem autorização.
-Regras de negócio implementadas
+Regras de negócio implementadas:
 Cada banda deve possuir uma identificação positiva e única.
 Uma banda deve ter nome, cidade, categoria musical e categoria etária preenchidos.
 O cadastro de um integrante exige que já exista pelo menos uma banda cadastrada.
@@ -113,6 +112,6 @@ As bandas e os integrantes possuem identificações próprias para facilitar os 
 A classificação considera duas categorias em conjunto: a musical e a etária. Dessa forma, bandas só concorrem entre si quando pertencem ao mesmo grupo.
 A pontuação total é usada como classificação principal, com Técnica e Musicalidade como critérios de desempate, nessa ordem.
 A exclusão de uma banda é bloqueada quando existem registros dependentes dela, evitando vínculos inválidos.
-Registro do uso de ferramentas de IA
+Registro do uso de ferramentas de IA:
 Foi utilizado o ChatGPT (OpenAI) como ferramenta de apoio durante o desenvolvimento do projeto. A ferramenta foi utilizada para esclarecer dúvidas sobre linguagem C, auxiliar na identificação e correção de erros, sugerir melhorias na organização e validação do código, apoiar a revisão dos módulos e ajudar na elaboração da documentação.
 As sugestões foram analisadas e adaptadas ao funcionamento e aos requisitos do trabalho. O grupo realizou testes no programa e deve estar preparado para explicar as estruturas, funções e regras implementadas durante a apresentação.
